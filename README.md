@@ -59,7 +59,7 @@ cd ipynb && jupyter lab
 | `orf_endotypes_figures.ipynb` | R | the clustered heatmaps of the counts lens, with the groups at K = 3, 4, 5 and the cross-tables against the comparison group, drawn from the tables of the analysis notebook (run it first) |
 | `usage_endotypes_analysis.ipynb` | Python | endotype discovery by splicing (the usage lens): the share of each gene's reads going to each predicted protein, most variable shares, same clustering as the counts lens |
 | `usage_endotypes_figures.ipynb` | R | the clustered heatmap of the usage lens, from the tables of the analysis notebook (run it first) |
-| `orf_limma_voom.ipynb` | R | which predicted proteins differ between the groups: limma with `voomWithQualityWeights` (plain voom and the pipeline's edgeR beside it), novel versus known, volcano, and a heatmap labelled semi-supervised (selected by group, for display) |
+| `orf_limma_voom.ipynb` | R | which predicted proteins differ between the groups: limma with `voomWithQualityWeights` (plain voom and the pipeline's edgeR beside it), novel versus known, volcano, a heatmap labelled semi-supervised (selected by group, for display), and a second exploratory heatmap of the top 50 proteins by nominal p value when few or none pass FDR |
 | `endotype_clinical_analysis.ipynb` | Python | do the sample groups from the endotype notebooks and the comparison group differ in BASDAI and BASFI (built from the questionnaire items; first visit and mean over visits)? Descriptive, no prediction; reads `../clinical_data` and `../lrp2_data` (patient data, do not commit its tables) |
 | `endotype_clinical_figures.ipynb` | R | the clinical scores by group and by sample group, from the tables of the clinical analysis notebook (run it first) |
 | `fusion_proteins_analysis.ipynb` | Python | the transcripts classified as fusions: fused genes, predicted protein, NMD signal, expression by group, the other transcripts of the fused genes and their NMD status; saves tables and an IGV track |
@@ -74,7 +74,7 @@ cd ipynb && jupyter lab
 | `usage.ipynb` | R | stacked bars of isoform and ORF shares per sample, for the genes with a significant change in use (DRIMSeq) |
 | `splicing.ipynb` | R | volcano of splicing variants (change in PSI against cluster adjusted p) and the PSI matrix by sample, with the change between groups |
 | `classification.ipynb` | R | SQANTI categories (FSM, ISM, NIC, NNC) for transcripts and proteins |
-| `igv_files.ipynb` | Python | sorted, bgzip-compressed, indexed files in `igv/`, including tracks of the group-specific and significant features |
+| `igv_files.ipynb` | Python | sorted, bgzip-compressed, indexed files in `igv/`, including tracks of the group-specific and significant features, and exploratory tracks of the top alternatively spliced proteins (DRIMSeq usage) and junctions (leafcutter), ranked by adjusted p value whether or not they pass FDR |
 
 `ipynb/paths.json` is the one place that says where a run is: `run_dir`, the `comparison` name (prefix of the S4 file names), the `dataset_name` (prefix of the S3 file names) and the folders inside the run. To look at another run, change these and nothing else. Every figure is saved in `ipynb/figures/` as PNG and PDF, named with the comparison (`<comparison>_<name>.png`), and tables go to `ipynb/tables/`. The code that does the work is in `ipynb/src/`; each notebook cell only calls it.
 
