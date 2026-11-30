@@ -12,6 +12,9 @@ dependencies:
   - ipykernel
   - pysam
   - pandas
+  # clustering for ipynb/orf_endotypes_analysis.ipynb (Ward trees, k-means, silhouette)
+  - scipy
+  - scikit-learn
   # tables and plots
   - r-tidyverse
   - r-data.table

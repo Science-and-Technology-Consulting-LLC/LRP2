@@ -55,6 +55,10 @@ cd ipynb && jupyter lab
 | Notebook | Kernel | Makes |
 |---|---|---|
 | `volcano.ipynb` | R | volcano plots of genes, transcript isoforms and ORFs; isoform and ORF points are coloured known or novel (SQANTI) |
+| `orf_endotypes_analysis.ipynb` | Python | endotype discovery at the predicted-protein level: z-scored ORF expression, Ward trees on samples and ORFs, k-means with a silhouette scan, for three ORF sets (those that differ between groups, the most variable, and the immune set: HLA, interferon 28, NF-kB 11, ERAP1/2); saves tables. Needs scipy and scikit-learn (`pip install scipy scikit-learn` if they are missing) |
+| `orf_endotypes_figures.ipynb` | R | the clustered heatmaps, silhouette plot and sample-cluster tables, drawn from the tables of the analysis notebook (run it first) |
+| `fusion_proteins_analysis.ipynb` | Python | the transcripts classified as fusions: fused genes, predicted protein, NMD signal, expression by group, the other transcripts of the fused genes and their NMD status; saves tables and an IGV track |
+| `fusion_proteins_figures.ipynb` | R | figures for the fusions, drawn from the tables of the analysis notebook (run it first) |
 | `review.ipynb` | R | one-page review for a PI: counts from the edgeR tables, then the figures and tables the other notebooks saved, each with a note on how to read it, what the analysis does not show, and cited methods. Run it last |
 | `wgcna_orfs.ipynb` | R | the same WGCNA on predicted ORFs (protein forms) instead of isoforms |
 | `wgcna_isoforms.ipynb` | R | WGCNA: modules of transcript isoforms that move together, tested against the group, with known or novel counts per module (installs WGCNA on first run) |

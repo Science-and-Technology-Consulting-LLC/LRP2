@@ -1,0 +1,70 @@
+BPPARAM class:  SerialParam 
+Workers:  1 
+
+--- Reading transcript and ORF count files and sample sheet ---
+Filtering to 8 samples from groups HepG2 and K562
+
+Running gene-level differential expression analysis...
+Using classic mode.
+Genes with FDR < 0.05: 15
+       K562-HepG2
+Down            7
+NotSig          3
+Up              8
+`summarise()` has grouped output by 'reference_gene_id'. You can override using
+the `.groups` argument.
+Joining with `by = join_by(reference_gene_id)`
+Joining with `by = join_by(reference_gene_id)`
+Joining with `by = join_by(reference_gene_id)`
+null device 
+          1 
+
+Running transcript-level differential expression analysis...
+Using classic mode.
+Transcripts with FDR < 0.05: 25
+       K562-HepG2
+Down           13
+NotSig         13
+Up             12
+Joining with `by = join_by(isoform_id)`
+Joining with `by = join_by(isoform_id)`
+Joining with `by = join_by(isoform_id)`
+null device 
+          1 
+
+Running ORF-level differential expression analysis...
+Using classic mode.
+ORFs with FDR < 0.05: 22
+       K562-HepG2
+Down           11
+NotSig          5
+Up             11
+Joining with `by = join_by(orf_all_isoform_id)`
+Joining with `by = join_by(orf_all_isoform_id)`
+Joining with `by = join_by(orf_all_isoform_id)`
+null device 
+          1 
+
+Running differential transcript usage analysis with DRIMSeq...
+Before filtering: 20 genes, 305 transcripts
+After filtering: 16 genes, 64 transcripts
+! Using a subset of 0.1 genes to estimate common precision !
+
+! Using common_precision = 49.0614 as prec_init !
+
+! Using 0 as a shrinkage factor !
+
+Genes with DTU (adj_pvalue < 0.05): 4
+Transcripts with differential usage (adj_pvalue < 0.05): 3
+
+Running differential ORF usage analysis with DRIMSeq...
+Before filtering (ORF DU): 20 genes, 132 ORFs
+After filtering (ORF DU): 13 genes, 38 ORFs
+! Using a subset of 0.1 genes to estimate common precision !
+
+! Using common_precision = 16.489 as prec_init !
+
+! Using 0 as a shrinkage factor !
+
+Genes with DPU (adj_pvalue < 0.05): 1
+ORFs with differential usage (adj_pvalue < 0.05): 0

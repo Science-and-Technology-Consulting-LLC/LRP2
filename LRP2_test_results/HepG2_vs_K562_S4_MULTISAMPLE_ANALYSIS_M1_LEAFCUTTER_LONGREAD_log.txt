@@ -1,0 +1,26 @@
+Importing gtf and filtering by type = exon...
+Processing transcripts...
+Done! Generated 305 PSL entries
+Warning message:
+In left_join(., counts_long, by = "trans_id") :
+  Detected an unexpected many-to-many relationship between `x` and `y`.
+ℹ Row 1 of `x` matches multiple rows in `y`.
+ℹ Row 2145 of `y` matches multiple rows in `x`.
+ℹ If a many-to-many relationship is expected, set `relationship =
+  "many-to-many"` to silence this warning.
+`summarise()` has grouped output by 'chr', 'intron_start', 'intron_end',
+'junc_id'. You can override using the `.groups` argument.
+[1] "Printing summary of intron-cluster sizes = how many junctions across in clusters"
+[1] "Printing summary of intron-cluster sizes = how many junctions across in clusters"
+`summarise()` has grouped output by 'chr', 'cluster_idx', 'isoforms'. You can
+override using the `.groups` argument.
+/opt/leafcutter_longread/leafcutter_ds.py:49: SyntaxWarning: invalid escape sequence '\s'
+  counts = pd.read_table(args.counts_file, sep = '\s+')
+/opt/leafcutter_longread/leafcutter_ds.py:59: SyntaxWarning: invalid escape sequence '\s'
+  meta = pd.read_table(args.groups_file, header=None, sep = '\s+')
+Loading counts from HepG2_vs_K562.lr_leafcutter.perind_numers.counts.gz
+Loading metadata from HepG2_vs_K562.lr_leafcutter.filtered_groups_file.txt
+Settings: Namespace(counts_file='HepG2_vs_K562.lr_leafcutter.perind_numers.counts.gz', groups_file='HepG2_vs_K562.lr_leafcutter.filtered_groups_file.txt', baseline_group='HepG2', output_prefix='HepG2_vs_K562', max_cluster_size=inf, min_samples_per_intron=2, min_samples_per_group=1, min_coverage=20, min_unique_vals=10, exon_file=None, init='brr', timeit=False, num_threads=12)
+Running differential splicing analysis...
+No exon_file provided.
+Saving results...
