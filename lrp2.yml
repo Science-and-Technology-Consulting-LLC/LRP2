@@ -15,6 +15,9 @@ dependencies:
   # clustering for ipynb/orf_endotypes_analysis.ipynb (Ward trees, k-means, silhouette)
   - scipy
   - scikit-learn
+  # limma with voomWithQualityWeights for ipynb/orf_limma_voom.ipynb
+  - bioconductor-limma
+  - bioconductor-edger
   # tables and plots
   - r-tidyverse
   - r-data.table
